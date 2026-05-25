@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "skills": {
+    "brainstorming-pro": {
+      "name": "Brainstorming Pro",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=brainstorming-pro",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-05-24T15:20:10Z"
+    },
+    "compound-eng-brainstorming": {
+      "name": "ia-brainstorming",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=compound-eng-brainstorming",
+      "source": "community",
+      "version": "4.0.3",
+      "installedAt": "2026-05-24T15:20:12Z"
+    }
+  }
+}
